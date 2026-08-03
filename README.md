@@ -7,9 +7,13 @@ Objetivos: Descobrir as melhores formas de investir suas finanacias e saber sobr
 Fontes:
 
 https://investidor10.com.br/conteudo/luiz-barsi-o-maior-investidor-individual-do-brasil-110500/
+
 https://pt.wikipedia.org/wiki/Luiz_Barsi_Filho
+
 https://www.youtube.com/watch?v=j1ATvGZ7CK8&t=13s
+
 https://www.youtube.com/watch?v=TLGNee4XLVg
+
 https://www.youtube.com/watch?v=QNrDO3xtFPs&t=5s
 
 Engenharia de Prompt : 
